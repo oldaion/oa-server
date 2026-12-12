@@ -1,12 +1,19 @@
 {
-    "updatedAt":  "2026-12-12T11:45:32Z",
+    "updatedAt":  "2026-12-12T22:20:31Z",
     "launcherManifestUrls":  [
-                                 "http://127.0.0.1:8080/launcher/manifest.json"
+                                 "https://cdn1.oldaion.com/launcher/manifest.json",
+                                 "https://cdn2.oldaion.com/launcher/manifest.json",
+                                 "https://cdn1.oa-mirror.com/launcher/manifest.json",
+                                 "https://cdn2.oa-mirror.com/launcher/manifest.json"
                              ],
     "uiManifestUrls":  [
-                           "http://127.0.0.1:8080/ui/manifest.json"
+                           "https://cdn1.oldaion.com/ui/manifest.json",
+                           "https://cdn2.oldaion.com/ui/manifest.json",
+                           "https://cdn1.oa-mirror.com/ui/manifest.json",
+                           "https://cdn2.oa-mirror.com/ui/manifest.json"
                        ],
     "apiBaseUrls":  [
-
+                        "https://oldaion.com/api/launcher",
+                        "https://oa-mirror.com/api/launcher"
                     ]
 }
