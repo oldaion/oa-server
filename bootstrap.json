@@ -1,0 +1,12 @@
+{
+    "updatedAt":  "2026-12-11T22:31:31Z",
+    "launcherManifestUrls":  [
+                                 "http://127.0.0.1:8080/launcher/manifest.json"
+                             ],
+    "uiManifestUrls":  [
+                           "http://127.0.0.1:8080/ui/manifest.json"
+                       ],
+    "apiBaseUrls":  [
+
+                    ]
+}
